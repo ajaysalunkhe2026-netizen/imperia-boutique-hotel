@@ -1,4 +1,4 @@
-const whatsappNumber = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER?.replace(/\\D/g, "");
+const whatsappNumber = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER?.replace(/\D/g, "");
 const bookingLink = whatsappNumber
   ? `https://wa.me/${whatsappNumber}?text=${encodeURIComponent("Hello, I would like to enquire about a stay at Imperia Boutique Hotel.")}`
   : "#contact";
